@@ -1,2 +1,1 @@
-# CRICKET-MOTION-ANALYIS
-AN AI PROJECT ON CRICKET MOTION ANALYSIS
+This project presents a video-based biomechanical analysis of cricket, combining motion data extracted from player recordings with computational techniques implemented in Python. The dataset (CSV files) captures key positional and temporal information from cricket videos, while the Jupyter Notebook processes this data to evaluate batting and bowling mechanics. Core aspects such as stance, trigger movements, bat angle, timing, stride length, and release mechanics are analyzed to provide actionable performance insights for research, sports science, and coaching applications.
